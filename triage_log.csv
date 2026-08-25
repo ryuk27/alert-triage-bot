@@ -1,0 +1,503 @@
+timestamp,alert_type,host,severity,reason,escalate_to,source
+2026-08-12T19:20:30.304523,failed_logins,10.0.0.5,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,rule
+2026-08-12T19:20:30.304651,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,rule
+2026-08-12T19:20:30.304732,disk_space,db-server-01,P2,Disk at 94% - risk of disruption.,System Owner,rule
+2026-08-12T19:20:30.570187,failed_logins,10.0.0.9,P3,Failed login count within normal range.,Log only,rule
+2026-08-12T19:24:12.484999,failed_logins,10.0.0.5,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:24:12.736918,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:24:12.897238,disk_space,db-server-01,P2,Disk at 94% - risk of disruption.,System Owner,ai
+2026-08-12T19:28:38.002182,failed_logins,app-server-03,P2,"59 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:28:39.448521,failed_logins,app-server-03,P2,Multiple failed logins from a low-reputation IP address.,Security Team,ai
+2026-08-12T19:28:40.330287,failed_logins,db-server-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:28:40.643031,disk_space,db-server-01,P2,"Disk usage is elevated but not yet critical, requires monitoring.",DBA team,ai
+2026-08-12T19:28:40.986790,disk_space,web-server-01,P2,"Disk usage elevated, but not critical at this time.",NOC,ai
+2026-08-12T19:28:41.929280,failed_logins,app-server-03,P2,Multiple failed logins from a suspicious IP address.,Security Team,ai
+2026-08-12T19:28:47.806461,failed_logins,db-server-02,P2,"36 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:28:48.686620,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:28:48.940813,disk_space,web-server-01,P2,Disk usage is elevated but not critical at 70% usage.,SysAdmin,ai
+2026-08-12T19:28:49.427156,host_down,app-server-03,P2,app-server-03 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:28:50.226572,failed_logins,web-server-02,P2,High failed login count with unknown IP reputation score.,Security Team,ai
+2026-08-12T19:28:51.024329,failed_logins,web-server-02,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:28:51.546731,disk_space,app-server-03,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:28:52.068388,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:28:53.086534,failed_logins,app-server-03,P2,"36 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:28:53.305928,disk_space,vpn-gateway-01,P2,"Moderate disk usage, but not critical.",Network Operations,ai
+2026-08-12T19:28:54.189718,beaconing,db-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:28:54.445178,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:28:55.138102,failed_logins,vpn-gateway-01,P2,High failed login count from a specific IP address.,Security Team,ai
+2026-08-12T19:28:55.946858,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:28:56.166518,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:28:56.386542,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:28:57.141843,failed_logins,web-server-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:28:57.484988,host_down,app-server-03,P2,app-server-03 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:28:58.149232,failed_logins,web-server-01,P2,"73 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:28:59.026500,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:28:59.256134,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:29:01.519507,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:29:04.746049,failed_logins,vpn-gateway-01,P2,"54 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:29:07.003523,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:29:09.904850,failed_logins,db-server-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:13.326405,disk_space,db-server-02,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:29:15.526280,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:29:18.826781,disk_space,app-server-03,P2,"Disk usage is elevated, but not at critical levels.",Server Admin,ai
+2026-08-12T19:29:20.586550,failed_logins,db-server-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:24.546755,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:27.406466,failed_logins,vpn-gateway-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:29.826551,disk_space,vpn-gateway-01,P2,Disk at 97% - risk of disruption.,System Owner,ai
+2026-08-12T19:29:32.906985,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:35.110418,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:29:37.969704,failed_logins,app-server-03,P2,Multiple failed logins from a single IP address with unknown reputation score.,Security Team,ai
+2026-08-12T19:29:40.707091,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:43.686651,failed_logins,web-server-02,P2,"35 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:29:46.557138,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:50.589649,beaconing,web-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:52.784461,disk_space,web-server-01,P2,Disk usage is elevated but not critical at 45% usage.,Server Admin,ai
+2026-08-12T19:29:55.608493,beaconing,db-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:29:58.430050,failed_logins,db-server-02,P2,"43 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:30:01.081962,failed_logins,web-server-02,P2,"65 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:30:04.243704,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:06.654186,disk_space,app-server-03,P2,"Disk usage is elevated, but not at a critical level, and no other indicators of potential issues.",NOC,ai
+2026-08-12T19:30:09.961374,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:12.329512,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:30:15.370438,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:18.254770,beaconing,db-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:21.527765,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:30:24.456219,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:26.807157,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:30:29.670400,failed_logins,vpn-gateway-01,P2,Failed login count exceeds normal threshold.,Security Team,ai
+2026-08-12T19:30:31.932654,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:30:35.167442,disk_space,vpn-gateway-01,P2,"Disk usage elevated, but not critical at 56% usage.",Network Operations,ai
+2026-08-12T19:30:38.122197,beaconing,db-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:41.107916,failed_logins,app-server-03,P2,"78 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:30:44.055153,beaconing,web-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:47.047893,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:49.910152,failed_logins,web-server-01,P2,High failed login count with unknown IP reputation score.,Security Team,ai
+2026-08-12T19:30:52.770161,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:30:54.967287,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:30:57.829764,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:31:00.689941,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:31:03.986894,disk_space,vpn-gateway-01,P2,"Disk usage elevated but not critical, considering the host is a VPN gateway.",Network Operations,ai
+2026-08-12T19:31:07.069120,failed_logins,vpn-gateway-01,P2,"78 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:31:09.273339,disk_space,web-server-01,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:31:11.470530,host_down,app-server-03,P2,app-server-03 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:31:14.767337,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:31:16.967586,disk_space,web-server-01,P2,Disk at 95% - risk of disruption.,System Owner,ai
+2026-08-12T19:31:19.896223,failed_logins,app-server-03,P2,Multiple failed logins from a suspicious IP with unknown reputation.,Security Team,ai
+2026-08-12T19:31:23.127770,host_down,app-server-03,P2,app-server-03 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:31:25.557369,disk_space,db-server-02,P2,"Disk usage is high but not at critical levels, still requires attention.",DBA team,ai
+2026-08-12T19:31:27.750157,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:31:31.107180,disk_space,app-server-03,P2,"Moderate disk usage, but not critical.",NOC,ai
+2026-08-12T19:31:33.941777,failed_logins,db-server-01,P2,High failed login count with unknown IP reputation score.,Security Team,ai
+2026-08-12T19:31:36.771573,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:31:39.630879,failed_logins,db-server-02,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:31:41.833599,disk_space,vpn-gateway-01,P2,"Disk usage elevated, but not critical enough to warrant a P4.",Network Operations,ai
+2026-08-12T19:31:45.127617,host_down,app-server-03,P2,app-server-03 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:31:47.397064,disk_space,db-server-02,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:31:49.747577,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:31:53.491271,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:31:55.687812,disk_space,web-server-01,P2,Disk at 92% - risk of disruption.,System Owner,ai
+2026-08-12T19:31:58.551577,failed_logins,web-server-02,P2,High failed login count with unknown IP reputation score.,Security Team,ai
+2026-08-12T19:32:01.410332,failed_logins,web-server-02,P2,"80 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:32:03.615522,disk_space,db-server-02,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:32:06.473272,failed_logins,vpn-gateway-01,P2,High failed login count with unknown IP reputation score.,Security Team,ai
+2026-08-12T19:32:09.771725,disk_space,app-server-03,P2,Disk usage is elevated but not critical at 44% usage.,Server Admin,ai
+2026-08-12T19:32:12.630906,failed_logins,web-server-02,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:32:14.837409,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:32:17.690716,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:32:20.636995,failed_logins,web-server-01,P2,"32 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:32:24.080204,host_down,app-server-03,P2,app-server-03 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:37:12.514605,beaconing,10.0.0.5,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:42:33.798314,failed_logins,10.0.0.5,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:42:34.069945,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:42:34.328080,disk_space,db-server-01,P2,Disk at 94% - risk of disruption.,System Owner,ai
+2026-08-12T19:42:52.549092,beaconing,web-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:42:52.723065,disk_space,db-server-01,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:42:53.588114,failed_logins,web-server-02,P2,"49 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:42:53.837295,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:42:54.512061,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:42:54.690937,disk_space,web-server-02,P4,Disk usage is elevated but not critical at 45%,Monitor only,ai
+2026-08-12T19:42:55.437521,beaconing,app-server-03,P1,Regular-interval connections to external IP indicate possible C2 beacon activity from app-server-03,SOC L2 / Security on-call,ai
+2026-08-12T19:42:55.788038,disk_space,vpn-gateway-01,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:42:56.668324,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:42:57.551056,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:42:58.469159,beaconing,db-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:42:59.377437,failed_logins,db-server-01,P2,"66 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:43:00.240934,failed_logins,vpn-gateway-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:43:00.631434,host_down,vpn-gateway-01,P1,vpn-gateway-01 is a critical host and its unavailability could impact entire network access,NOC Shift Lead,ai
+2026-08-12T19:43:01.511881,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:43:01.951494,host_down,vpn-gateway-01,P1,"VPN gateway is down, which could impact remote access and potentially disrupt business operations",NOC Shift Lead,ai
+2026-08-12T19:43:02.883103,beaconing,db-server-02,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:43:03.136905,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:43:03.490254,host_down,vpn-gateway-01,P1,VPN gateway is a critical infrastructure component and its unavailability could impact remote access and business operations,NOC Shift Lead,ai
+2026-08-12T19:43:04.201135,failed_logins,vpn-gateway-01,P3,Failed login count within normal range.,Log only,ai
+2026-08-12T19:43:05.028168,failed_logins,app-server-03,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:43:10.619058,failed_logins,web-server-01,P3,Failed login count within normal range.,Log only,ai
+2026-08-12T19:43:11.423213,failed_logins,vpn-gateway-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:43:11.702325,disk_space,web-server-01,P4,Disk usage is elevated but not critical at 67%.,Monitor only,ai
+2026-08-12T19:43:11.952087,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:43:12.948889,failed_logins,web-server-01,P2,"71 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:43:13.168959,disk_space,vpn-gateway-01,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:43:13.852533,failed_logins,app-server-03,P2,"50 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:43:14.759007,failed_logins,db-server-02,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:43:15.635255,beaconing,web-server-02,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beacon activity,SOC L2 / Security on-call,ai
+2026-08-12T19:43:16.689339,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon from a critical host (vpn-gateway-01),SOC L2 / Security on-call,ai
+2026-08-12T19:43:16.911413,disk_space,db-server-01,P4,Disk usage is elevated but not critical at 48%,Monitor only,ai
+2026-08-12T19:43:19.173090,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:43:21.387715,disk_space,vpn-gateway-01,P4,Disk usage is elevated but not critical at 41% used.,Monitor only,ai
+2026-08-12T19:43:23.728434,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:43:26.618483,beaconing,web-server-01,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:43:29.418890,failed_logins,db-server-02,P2,"37 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:43:31.693693,disk_space,app-server-03,P1,"Disk space at 98% is critically low, posing a high risk of immediate disruption to service",System Owner,ai
+2026-08-12T19:43:34.599001,beaconing,web-server-02,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:43:36.984629,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:43:39.839459,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:43:42.661144,failed_logins,db-server-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:43:45.593589,beaconing,db-server-02,P1,Regular-interval connections to external IP indicate possible C2 beacon activity from db-server-02,SOC L2 / Security on-call,ai
+2026-08-12T19:43:48.588734,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:43:51.533284,beaconing,web-server-02,P1,Regular-interval connections to external IP indicate possible C2 beacon activity from web-server-02,SOC L2 / Security on-call,ai
+2026-08-12T19:43:53.903698,disk_space,db-server-02,P4,Disk usage is elevated but not critical at 40% used.,Monitor only,ai
+2026-08-12T19:43:56.747502,failed_logins,db-server-01,P2,"65 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:43:59.895992,failed_logins,vpn-gateway-01,P2,"77 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:44:02.448863,host_down,vpn-gateway-01,P1,"VPN gateway is down, which could impact remote access and potentially disrupt business operations",NOC Shift Lead,ai
+2026-08-12T19:44:04.917260,disk_space,web-server-02,P4,Disk usage is elevated but not critical at 69%.,Monitor only,ai
+2026-08-12T19:44:07.104920,disk_space,web-server-01,P4,Disk usage is elevated but not critical at 51%,Monitor only,ai
+2026-08-12T19:44:09.507075,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:44:12.563234,failed_logins,db-server-02,P2,"35 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:44:15.459850,failed_logins,db-server-02,P2,"57 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:44:17.720420,disk_space,db-server-01,P4,Disk usage is elevated but not critical at 52%,Monitor only,ai
+2026-08-12T19:44:21.371338,beaconing,web-server-02,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:44:24.450831,beaconing,db-server-02,P1,"Regular-interval connections to external IP indicate possible C2 beacon activity from a critical host, db-server-02",SOC L2 / Security on-call,ai
+2026-08-12T19:44:26.734444,disk_space,db-server-02,P2,Disk usage is at 90% which is a significant threshold and may impact database performance soon,Storage Team,ai
+2026-08-12T19:44:29.732920,failed_logins,db-server-01,P3,Failed login count within normal range.,Log only,ai
+2026-08-12T19:44:31.932111,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:44:34.203786,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:44:37.040755,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:44:39.939366,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon from a critical host (vpn-gateway-01) with a very high IP reputation score,SOC L2 / Security on-call,ai
+2026-08-12T19:44:42.272068,host_down,app-server-03,P2,app-server-03 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:44:45.007585,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:44:47.992142,beaconing,web-server-02,P1,Regular-interval connections to external IP indicate possible C2 beaconing activity from web-server-02,SOC L2 / Security on-call,ai
+2026-08-12T19:44:50.264521,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:44:52.612070,disk_space,app-server-03,P4,Disk usage is elevated but not critical at 66% used.,Monitor only,ai
+2026-08-12T19:44:55.525724,beaconing,db-server-01,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:44:58.408202,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon from a critical host (vpn-gateway-01),SOC L2 / Security on-call,ai
+2026-08-12T19:45:00.752113,disk_space,vpn-gateway-01,P4,Disk usage is elevated but not critical at 45%,Monitor only,ai
+2026-08-12T19:45:03.624282,failed_logins,web-server-01,P2,"57 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:45:06.912479,failed_logins,web-server-02,P2,"33 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:45:09.874010,beaconing,web-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-12T19:45:12.412600,disk_space,db-server-02,P1,"Disk space at 99% is critically low, posing a high risk of immediate disruption to database services",System Owner,ai
+2026-08-12T19:45:15.321089,failed_logins,vpn-gateway-01,P2,"44 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:45:17.485090,disk_space,db-server-02,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:45:19.889696,disk_space,app-server-03,P4,Disk usage is elevated but not critical at 63%,Monitor only,ai
+2026-08-12T19:45:22.153713,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:45:24.510347,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:45:27.373434,failed_logins,db-server-01,P2,"66 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:45:30.453536,failed_logins,db-server-02,P2,"40 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:45:33.533272,failed_logins,db-server-01,P3,"Failed login count is relatively low and IP reputation score is 0, indicating no known malicious activity.",Log only,ai
+2026-08-12T19:45:35.733269,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:45:38.024913,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:45:41.010204,beaconing,db-server-02,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:45:43.963211,failed_logins,vpn-gateway-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:45:47.170843,beaconing,db-server-02,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:45:49.432578,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:45:52.450858,failed_logins,app-server-03,P2,"71 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:45:55.329264,failed_logins,vpn-gateway-01,P2,"76 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:45:58.254629,failed_logins,app-server-03,P3,Failed login count within normal range and IP reputation score is low.,Log only,ai
+2026-08-12T19:46:00.428236,host_down,db-server-02,P2,db-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:46:03.450615,beaconing,db-server-01,P1,Regular-interval connections to external IP with a high IP reputation score indicate possible C2 beaconing activity,SOC L2 / Security on-call,ai
+2026-08-12T19:46:06.310585,failed_logins,web-server-02,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,ai
+2026-08-12T19:46:08.513860,disk_space,db-server-01,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-12T19:46:12.251047,failed_logins,db-server-02,P3,Failed login count within normal range.,Log only,ai
+2026-08-12T19:46:15.113219,failed_logins,web-server-02,P2,"80 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,ai
+2026-08-12T19:46:17.530955,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-12T19:46:19.950879,disk_space,app-server-03,P4,Disk usage is elevated but not critical at 55%,Monitor only,ai
+2026-08-18T22:45:01.080468,failed_logins,10.0.0.5,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,rule
+2026-08-18T22:45:01.086058,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,rule
+2026-08-18T22:45:01.086149,disk_space,db-server-01,P2,Disk at 94% - risk of disruption.,System Owner,rule
+2026-08-18T22:45:01.733239,failed_logins,10.0.0.9,P3,Failed login count within normal range.,Log only,rule
+2026-08-18T22:45:03.217502,failed_logins,10.0.0.5,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:45:03.259878,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-18T22:45:03.293008,disk_space,db-server-01,P2,Disk at 94% - risk of disruption.,System Owner,rule_fallback
+2026-08-18T22:46:10.309712,beaconing,web-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:46:10.382964,disk_space,db-server-01,P4,Disk usage elevated but not critical.,Monitor only,rule_fallback
+2026-08-18T22:46:11.256587,failed_logins,web-server-02,P2,"49 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,rule_fallback
+2026-08-18T22:46:11.289797,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-18T22:46:12.333460,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:46:12.384399,disk_space,web-server-02,P4,Disk usage elevated but not critical.,Monitor only,rule_fallback
+2026-08-18T22:46:13.480706,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:46:13.610078,disk_space,vpn-gateway-01,P4,Disk usage elevated but not critical.,Monitor only,rule_fallback
+2026-08-18T22:46:15.029843,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:46:16.569826,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:46:18.113230,beaconing,db-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:52:10.682373,beaconing,web-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:52:11.554639,disk_space,db-server-01,P4,"Disk usage at 80% is elevated but not yet critical, matching the rule's assessment.",Monitor only,ai
+2026-08-18T22:52:13.374981,failed_logins,web-server-02,P2,"49 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,rule_fallback
+2026-08-18T22:52:14.395502,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-18T22:52:16.813850,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:52:17.914704,disk_space,web-server-02,P4,Disk usage elevated but not critical.,Monitor only,rule_fallback
+2026-08-18T22:52:19.898252,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:52:20.842831,disk_space,vpn-gateway-01,P4,Disk usage at 73% is elevated but not critical; continue monitoring.,Monitor only,ai
+2026-08-18T22:52:22.973979,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:52:24.950937,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:52:26.967809,beaconing,db-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:52:29.130804,failed_logins,db-server-01,P2,"66 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,rule_fallback
+2026-08-18T22:52:31.436471,failed_logins,vpn-gateway-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T22:52:32.688725,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-18T23:03:45.489456,beaconing,web-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T23:03:46.082902,disk_space,db-server-01,P4,Disk usage at 80% is high but not critical for a database server; no immediate impact on operations.,Monitor only,ai
+2026-08-18T23:03:47.823956,failed_logins,web-server-02,P2,49 failed login attempts from a clean IP suggest a possible brute‑force or misconfiguration but no confirmed malicious activity; P2 is appropriate.,NOC Shift Lead,ai
+2026-08-18T23:03:48.528155,host_down,web-server-02,P2,web-server-02 unreachable – likely a service outage; verify no planned maintenance and confirm connectivity,NOC Shift Lead,ai
+2026-08-18T23:03:50.462790,beaconing,db-server-02,P1,"Regular-interval connections to an external IP from a database server indicate potential command-and-control beaconing, which warrants immediate investigation regardless of the IP's clean reputation.",SOC L2 / Security on-call,ai
+2026-08-18T23:03:51.155582,disk_space,web-server-02,P4,Disk usage at 45% is within acceptable limits and does not pose an immediate risk.,Monitor only,ai
+2026-08-18T23:03:53.390747,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T23:03:53.982020,disk_space,vpn-gateway-01,P4,Disk usage at 73% is elevated but below critical thresholds; no immediate impact on services.,Monitor only,ai
+2026-08-18T23:03:55.519112,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-18T23:03:57.162677,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T23:03:58.918725,beaconing,db-server-01,P1,"Regular-interval connections to an external IP from a database server indicate potential C2 beaconing, which is a high‑impact threat even though the IP has a clean reputation.",SOC L2 / Security on-call,ai
+2026-08-18T23:04:01.239399,failed_logins,db-server-01,P2,"66 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,rule_fallback
+2026-08-18T23:04:03.449755,failed_logins,vpn-gateway-01,P1,Source IP has 100% abuse score - likely brute force.,SOC L2 / Security on-call,rule_fallback
+2026-08-18T23:04:04.322889,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-18T23:04:06.079372,beaconing,vpn-gateway-01,P1,Regular-interval beaconing from a critical VPN gateway to an IP with a maximum reputation score indicates a high likelihood of compromised C2 activity.,SOC L2 / Security on-call,ai
+2026-08-18T23:04:06.818224,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-18T23:04:08.722506,beaconing,db-server-02,P1,"High reputation score (100) combined with regular-interval beaconing to an external IP indicates likely C2 activity, warranting immediate attention.",SOC L2 / Security on-call,ai
+2026-08-18T23:04:09.599503,host_down,web-server-02,P2,"web-server-02 is unreachable, likely impacting web services but no evidence of broader outage or critical business impact. Standard response is to verify and restore service.",NOC Shift Lead,ai
+2026-08-18T23:04:10.573827,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-18T23:04:12.680497,failed_logins,vpn-gateway-01,P3,Failed login count within normal range.,Log only,rule_fallback
+2026-08-18T23:04:15.369937,failed_logins,app-server-03,P1,High abuse score (100) combined with 23 failed login attempts from a single IP indicates a likely brute force attack on app-server-03.,SOC L2 / Security on-call,ai
+2026-08-18T23:04:19.279325,failed_logins,web-server-01,P3,Failed login count within normal range.,Log only,rule_fallback
+2026-08-18T23:04:23.093440,failed_logins,vpn-gateway-01,P1,"High abuse score (100) combined with 52 failed login attempts on the VPN gateway indicates a likely brute force attack, warranting immediate attention.",SOC L2 / Security on-call,ai
+2026-08-18T23:04:27.085172,disk_space,web-server-01,P4,Disk usage at 67% is below critical thresholds and poses no immediate risk to service availability.,Monitor only,ai
+2026-08-19T23:04:47.881182,beaconing,web-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:04:48.721470,disk_space,db-server-01,P4,Disk usage elevated but not critical.,Monitor only,rule_fallback
+2026-08-19T23:04:50.880106,failed_logins,web-server-02,P2,"49 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,rule_fallback
+2026-08-19T23:04:51.474235,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-19T23:04:53.505080,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:04:54.166821,disk_space,web-server-02,P4,Disk usage at 45% is within normal operational range and does not pose an immediate risk.,Monitor only,ai
+2026-08-19T23:04:56.091432,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:04:57.001336,disk_space,vpn-gateway-01,P4,Disk usage at 73% is elevated but below critical thresholds; no immediate impact on services.,Monitor only,ai
+2026-08-19T23:04:58.805710,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:05:00.724362,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:05:02.982493,beaconing,db-server-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:05:05.200711,failed_logins,db-server-01,P2,"66 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,rule_fallback
+2026-08-19T23:05:09.474382,failed_logins,vpn-gateway-01,P1,43 failed login attempts from a high-risk IP (reputation 100) targeting the VPN gateway indicates a likely brute force attack.,SOC L2 / Security on-call,ai
+2026-08-19T23:05:10.127897,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-19T23:05:11.897098,beaconing,vpn-gateway-01,P1,High reputation score (100) combined with regular-interval beaconing from a VPN gateway indicates a likely compromised C2 channel.,SOC L2 / Security on-call,ai
+2026-08-19T23:05:12.590535,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-19T23:05:14.849961,beaconing,db-server-02,P1,"High IP reputation score (100) combined with regular-interval beaconing from a database server indicates likely C2 activity, warranting immediate attention.",SOC L2 / Security on-call,ai
+2026-08-19T23:05:15.354386,host_down,web-server-02,P2,"web-server-02 is unreachable, indicating a potential service outage that requires prompt investigation but is not immediately critical to overall system availability.",NOC Shift Lead,ai
+2026-08-19T23:05:16.216081,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-19T23:05:46.923877,failed_logins,10.0.0.5,P1,"Source IP has 100% abuse score and 47 failed login attempts on host 10.0.0.5, indicating a likely brute force attack.",SOC L2 / Security on-call,ai
+2026-08-19T23:05:47.365229,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,rule_fallback
+2026-08-19T23:05:48.021523,disk_space,db-server-01,P2,Disk usage at 94% on db-server-01 is high but not critical; risk of disruption if not addressed soon.,System Owner,ai
+2026-08-19T23:05:56.639314,beaconing,web-server-01,P1,"Regular-interval connections to an external IP from a web server indicate potential C2 beaconing, which is a high‑risk activity regardless of the IP’s clean reputation.",SOC L2 / Security on-call,ai
+2026-08-19T23:05:57.351910,disk_space,db-server-01,P4,Disk usage elevated but not critical.,Monitor only,ai
+2026-08-19T23:05:59.084712,failed_logins,web-server-02,P2,"49 failed logins, clean IP - possible misconfiguration.",NOC Shift Lead,rule_fallback
+2026-08-19T23:05:59.973581,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:06:01.710395,beaconing,db-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:06:02.286653,disk_space,web-server-02,P4,Disk usage at 45% is within normal operating range and does not pose an immediate risk.,Monitor only,ai
+2026-08-19T23:06:05.275790,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:06:06.150347,disk_space,vpn-gateway-01,P4,Disk usage at 73% is elevated but below critical thresholds; no immediate impact on services.,Monitor only,ai
+2026-08-19T23:06:09.389722,beaconing,app-server-03,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:06:11.557715,beaconing,web-server-02,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,rule_fallback
+2026-08-19T23:12:18.157860,failed_logins,10.0.0.5,P1,Source IP has maximum abuse score and 47 failed login attempts indicate a brute‑force attack.,SOC L2 / Security on-call,ai
+2026-08-19T23:12:18.748505,host_down,web-server-02,P2,web-server-02 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:12:19.412413,disk_space,db-server-01,P2,"Disk usage at 94% on db-server-01 poses a significant risk but not immediate failure, matching the rule suggestion.",System Owner,ai
+2026-08-19T23:13:04.516534,beaconing,web-server-01,P3,"Beaconing detected but IP reputation is clean (score 0), indicating low likelihood of malicious C2 activity",SOC L2 / Security on-call,ai
+2026-08-19T23:13:05.215409,disk_space,db-server-01,P4,"Disk usage at 80% is elevated but not yet critical, matching the rule suggestion",Monitor only,ai
+2026-08-19T23:13:07.222279,failed_logins,web-server-02,P2,49 failed logins from a clean IP likely indicates a misconfiguration rather than an active attack,NOC Shift Lead,ai
+2026-08-19T23:13:07.824796,host_down,web-server-02,P2,web-server-02 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:13:09.823019,beaconing,db-server-02,P3,"Beaconing detected but external IP has clean reputation (score 0), likely benign activity; downgrade severity",SOC L2 / Security on-call,ai
+2026-08-19T23:13:10.456385,disk_space,web-server-02,P4,"Disk usage at 45% is within normal limits, no immediate action needed.",Monitor only,ai
+2026-08-19T23:13:12.275202,beaconing,app-server-03,P3,"Beaconing detected but the external IP has a reputation score of 0, indicating no known malicious activity; monitor rather than immediate high-priority response.",SOC L2 / Security on-call,ai
+2026-08-19T23:13:12.987935,disk_space,vpn-gateway-01,P4,"73% disk usage is elevated but not critical, aligns with rule suggestion",Monitor only,ai
+2026-08-19T23:13:14.868872,beaconing,app-server-03,P3,"Beaconing pattern detected but external IP has a clean reputation (score 0), reducing immediate threat level.",SOC L2 / Security on-call,ai
+2026-08-19T23:13:16.188768,beaconing,web-server-02,P3,"Beaconing detected but external IP has a reputation score of 0, indicating no known malicious activity; monitor rather than immediate high-priority response.",SOC L2 / Security on-call,ai
+2026-08-19T23:13:18.214969,beaconing,db-server-01,P3,"Beaconing detected but external IP has a clean reputation (score 0), reducing immediate threat level; monitor rather than treat as critical.",SOC L2 / Security on-call,ai
+2026-08-19T23:13:20.179953,failed_logins,db-server-01,P2,66 failed login attempts from a clean IP indicate possible misconfiguration or brute‑force attempt; not critical enough for P1 but warrants attention.,NOC Shift Lead,ai
+2026-08-19T23:13:22.153970,failed_logins,vpn-gateway-01,P1,Source IP has maximum abuse score and a high number of failed logins indicating a brute‑force attack,SOC L2 / Security on-call,ai
+2026-08-19T23:13:22.862573,host_down,vpn-gateway-01,P2,vpn-gateway-01 is down and no maintenance is known; aligns with rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:13:24.396876,beaconing,vpn-gateway-01,P1,IP has maximum reputation score and beaconing pattern indicates high risk C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:13:24.996096,host_down,vpn-gateway-01,P2,vpn-gateway-01 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:13:26.509672,beaconing,db-server-02,P1,High reputation IP (score 100) and beaconing behavior indicate likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:13:27.213854,host_down,web-server-02,P2,web-server-02 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:13:27.889599,host_down,vpn-gateway-01,P2,"vpn-gateway-01 is unreachable and could impact VPN connectivity; no evidence of planned maintenance, so P2 is appropriate",NOC Shift Lead,ai
+2026-08-19T23:13:30.053019,failed_logins,vpn-gateway-01,P3,Failed login count is within normal range and IP reputation is low (0).,Log only,ai
+2026-08-19T23:13:31.802521,failed_logins,app-server-03,P1,Source IP has maximum abuse score and multiple failed logins indicating a brute‑force attack,SOC L2 / Security on-call,ai
+2026-08-19T23:13:33.784306,failed_logins,web-server-01,P3,Failed login count is within normal range and IP reputation is clean,Log only,ai
+2026-08-19T23:13:45.092982,failed_logins,vpn-gateway-01,P1,Source IP has maximum abuse score and 52 failed login attempts indicate a brute-force attack,SOC L2 / Security on-call,ai
+2026-08-19T23:13:45.743622,disk_space,web-server-01,P4,"Disk usage at 67% is elevated but not critical, aligns with rule suggestion",Monitor only,ai
+2026-08-19T23:13:46.354552,host_down,web-server-01,P2,"web-server-01 is unreachable and no maintenance window is known, matching the rule suggestion",NOC Shift Lead,ai
+2026-08-19T23:13:48.379550,failed_logins,web-server-01,P2,"71 failed logins indicate possible brute‑force or misconfiguration; IP reputation is clean, so not an immediate high‑risk attack",NOC Shift Lead,ai
+2026-08-19T23:13:49.214221,disk_space,vpn-gateway-01,P4,"Disk usage at 65% is elevated but not critical, aligns with rule suggestion",Monitor only,ai
+2026-08-19T23:13:50.973604,failed_logins,app-server-03,P2,"50 failed logins from a clean IP likely internal misconfiguration, not immediate threat",NOC Shift Lead,ai
+2026-08-19T23:13:52.761808,failed_logins,db-server-02,P1,Source IP has maximum abuse score and 51 failed login attempts indicate a brute‑force attack.,SOC L2 / Security on-call,ai
+2026-08-19T23:13:53.944450,beaconing,web-server-02,P1,IP reputation is max (100) and beaconing behavior indicates likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:13:55.441463,beaconing,vpn-gateway-01,P3,"Beaconing detected but the external IP has a reputation score of 0, indicating no known malicious activity; likely benign or misconfiguration.",SOC L2 / Security on-call,ai
+2026-08-19T23:13:56.156287,disk_space,db-server-01,P4,Disk usage at 48% is within normal thresholds and not critical.,Monitor only,ai
+2026-08-19T23:13:56.986316,host_down,web-server-01,P2,web-server-01 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:13:57.804138,disk_space,vpn-gateway-01,P4,"41% disk usage is well below critical thresholds, aligns with rule suggestion",Monitor only,ai
+2026-08-19T23:13:58.384655,host_down,web-server-01,P2,web-server-01 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:14:00.855486,beaconing,web-server-01,P1,IP reputation is maximum (100) and beaconing behavior indicates likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:14:04.597834,failed_logins,db-server-02,P2,37 failed logins from a clean IP likely indicate a misconfiguration rather than an active attack.,NOC Shift Lead,ai
+2026-08-19T23:14:07.259060,disk_space,app-server-03,P1,"Disk usage at 98% on a production app server poses an immediate risk of service disruption, warranting highest priority",System Owner,ai
+2026-08-19T23:14:09.695841,beaconing,web-server-02,P1,High reputation score (100) and beaconing behavior indicate likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:14:13.366507,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:14:15.841470,beaconing,db-server-02,P3,"Beaconing detected but external IP has a reputation score of 0, indicating low malicious likelihood; likely benign activity.",SOC L1,ai
+2026-08-19T23:14:19.128633,failed_logins,db-server-01,P1,"Source IP has maximum abuse score and multiple failed login attempts, indicating a likely brute-force attack.",SOC L2 / Security on-call,ai
+2026-08-19T23:14:22.003805,beaconing,db-server-02,P3,"Beaconing detected but external IP has a reputation score of 0, indicating low malicious likelihood; likely benign activity.",SOC L1,ai
+2026-08-19T23:14:25.685257,beaconing,db-server-02,P3,"Beaconing detected but external IP has clean reputation (score 0), reducing likelihood of malicious C2 activity; monitor rather than immediate high-priority response",SOC L2 / Security on-call,ai
+2026-08-19T23:14:28.863319,beaconing,web-server-02,P3,"Beaconing detected but IP reputation is clean (score 0), indicating low likelihood of malicious C2 activity.",SOC L2 / Security on-call,ai
+2026-08-19T23:14:31.417721,disk_space,db-server-02,P4,"Disk usage at 40% is within normal limits, no immediate action required.",Monitor only,ai
+2026-08-19T23:14:34.964769,failed_logins,db-server-01,P2,65 failed logins from a clean IP indicate possible misconfiguration or brute‑force attempt; severity P2 is appropriate,NOC Shift Lead,ai
+2026-08-19T23:14:37.561624,failed_logins,vpn-gateway-01,P2,"High number of failed logins (77) from a clean IP suggests possible brute‑force or misconfiguration, matching rule suggestion.",NOC Shift Lead,ai
+2026-08-19T23:14:41.345130,host_down,vpn-gateway-01,P2,vpn-gateway-01 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:14:43.990669,disk_space,web-server-02,P4,"Disk usage at 69% is elevated but not yet critical, matching the rule suggestion.",Monitor only,ai
+2026-08-19T23:14:46.753975,disk_space,web-server-01,P4,Disk usage at 51% is elevated but not critical,Monitor only,ai
+2026-08-19T23:14:49.370723,beaconing,web-server-02,P1,High reputation score (100) and beaconing behavior indicate likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:14:52.557610,failed_logins,db-server-02,P2,35 failed logins from a clean IP; likely a misconfiguration but warrants attention,NOC Shift Lead,ai
+2026-08-19T23:14:55.390691,failed_logins,db-server-02,P2,57 failed logins from a clean IP likely indicate a misconfiguration rather than an active attack,NOC Shift Lead,ai
+2026-08-19T23:14:58.306698,disk_space,db-server-01,P4,"Disk usage at 52% is elevated but not critical, aligns with rule suggestion.",Monitor only,ai
+2026-08-19T23:15:01.416251,beaconing,web-server-02,P1,High reputation score and beaconing behavior indicate likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:15:03.602000,beaconing,db-server-02,P3,IP reputation is 0 (benign) and beaconing likely benign internal monitoring; not critical,SOC L1,ai
+2026-08-19T23:15:07.141690,disk_space,db-server-02,P3,90% disk usage on a database server is approaching critical levels and could impact services; requires prompt attention,Sysadmin,ai
+2026-08-19T23:15:11.450781,failed_logins,db-server-01,P3,"Failed login count is within normal range and IP reputation is clean, no immediate threat.",Log only,ai
+2026-08-19T23:15:13.124710,host_down,db-server-01,P2,Host db-server-01 is down and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:15:15.750597,host_down,web-server-01,P2,web-server-01 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:15:19.116974,beaconing,web-server-02,P3,"Beaconing pattern detected but external IP has neutral reputation (score 0), reducing immediate threat level.",SOC L2 / Security on-call,ai
+2026-08-19T23:15:21.839526,beaconing,vpn-gateway-01,P1,IP has maximum reputation score and beaconing behavior indicates high risk C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:15:25.572459,host_down,app-server-03,P2,Host app-server-03 is down and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:15:27.637020,beaconing,db-server-02,P3,"Beaconing detected but external IP has a clean reputation (score 0), reducing likelihood of malicious C2 activity; monitor rather than immediate high-priority response.",SOC L2 / Security on-call,ai
+2026-08-19T23:15:31.501977,beaconing,web-server-02,P3,"Beaconing detected but the external IP has a reputation score of 0, indicating no known malicious activity; monitor rather than immediate high-priority response.",SOC L1,ai
+2026-08-19T23:15:34.185216,host_down,web-server-01,P2,web-server-01 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:15:36.892222,disk_space,app-server-03,P4,"66% disk usage is elevated but not critical, aligns with rule suggestion",Monitor only,ai
+2026-08-19T23:15:40.237387,beaconing,db-server-01,P1,High reputation score and beaconing behavior indicate likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:15:43.176685,beaconing,vpn-gateway-01,P3,"Beaconing detected but the external IP has a reputation score of 0, indicating no known malicious activity; likely benign or misconfiguration.",SOC L2 / Security on-call,ai
+2026-08-19T23:15:45.945357,disk_space,vpn-gateway-01,P4,"Disk usage at 45% is within normal limits, no immediate action required.",Monitor only,ai
+2026-08-19T23:15:48.680894,failed_logins,web-server-01,P2,"57 failed logins from a clean IP likely internal misconfiguration, aligns with rule suggestion",NOC Shift Lead,ai
+2026-08-19T23:15:52.327216,failed_logins,web-server-02,P2,"33 failed logins from a clean IP likely a misconfiguration, aligns with rule suggestion",NOC Shift Lead,ai
+2026-08-19T23:15:55.277298,beaconing,web-server-01,P3,"Beaconing detected but external IP has a clean reputation (score 0), reducing immediate threat level.",SOC L2 / Security on-call,ai
+2026-08-19T23:15:57.724646,disk_space,db-server-02,P1,"Disk usage at 99% is critical and could cause immediate service disruption, warranting highest priority",System Owner,ai
+2026-08-19T23:16:00.517962,failed_logins,vpn-gateway-01,P2,44 failed logins from a clean IP could indicate a misconfiguration or brute‑force attempt but no immediate high‑impact threat,NOC Shift Lead,ai
+2026-08-19T23:16:04.165814,disk_space,db-server-02,P4,"Disk usage at 76% is elevated but below typical alert thresholds, no immediate risk.",Monitor only,ai
+2026-08-19T23:16:07.138584,disk_space,app-server-03,P4,"Disk usage at 63% is elevated but not critical, aligns with rule suggestion.",Monitor only,ai
+2026-08-19T23:16:09.782654,host_down,web-server-01,P2,web-server-01 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:16:13.316156,host_down,web-server-02,P2,web-server-02 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:16:15.967936,failed_logins,db-server-01,P2,66 failed logins from a clean IP indicate possible misconfiguration or brute‑force attempt; severity P2 is appropriate,NOC Shift Lead,ai
+2026-08-19T23:16:19.281381,failed_logins,db-server-02,P2,40 failed logins from a clean IP indicate possible misconfiguration but no immediate threat,NOC Shift Lead,ai
+2026-08-19T23:16:22.113546,failed_logins,db-server-01,P3,"Failed login count is low and IP reputation is clean, matching normal behavior",Log only,ai
+2026-08-19T23:16:25.516421,host_down,db-server-02,P2,Host db-server-02 is down and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:16:27.598895,host_down,web-server-02,P2,web-server-02 is unreachable and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:16:30.417659,beaconing,db-server-02,P1,High reputation IP (score 100) and beaconing behavior indicate likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:16:33.351539,failed_logins,vpn-gateway-01,P1,Source IP has maximum abuse score and 30 failed logins indicate brute force attack,SOC L2 / Security on-call,ai
+2026-08-19T23:16:35.966872,beaconing,db-server-02,P1,"IP reputation is maximum (100) and beaconing behavior indicates likely C2 activity, matching rule suggestion",SOC L2 / Security on-call,ai
+2026-08-19T23:16:39.792653,host_down,db-server-02,P2,Host db-server-02 is down and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:16:42.789711,failed_logins,app-server-03,P2,71 failed logins from a clean IP; likely misconfiguration or internal issue but not immediate critical breach,NOC Shift Lead,ai
+2026-08-19T23:16:45.021606,failed_logins,vpn-gateway-01,P2,"High number of failed logins (76) from a clean IP suggests possible misconfiguration or internal brute‑force attempt, but no malicious IP reputation; P2 is appropriate.",NOC Shift Lead,ai
+2026-08-19T23:16:48.286598,failed_logins,app-server-03,P3,Failed login count within normal range and IP reputation is low (0).,Log only,ai
+2026-08-19T23:16:51.999451,host_down,db-server-02,P2,Host db-server-02 is down and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:16:54.525755,beaconing,db-server-01,P1,IP has maximum reputation score and beaconing behavior indicates likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:16:59.056554,failed_logins,web-server-02,P1,"Source IP has maximum abuse score and a high number of failed logins, indicating a likely brute‑force attack.",SOC L2 / Security on-call,ai
+2026-08-19T23:17:01.399571,disk_space,db-server-01,P4,"66% disk usage is elevated but not critical, aligns with rule suggestion",Monitor only,ai
+2026-08-19T23:17:03.539598,failed_logins,db-server-02,P3,Failed login count is within normal range and IP reputation is low (0).,Log only,ai
+2026-08-19T23:17:06.798587,failed_logins,web-server-02,P2,80 failed logins from a clean IP could indicate misconfiguration but not immediate critical threat,NOC Shift Lead,ai
+2026-08-19T23:17:09.601137,host_down,db-server-01,P2,Host db-server-01 is down and no maintenance is known; matches rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:17:12.480447,disk_space,app-server-03,P4,"Disk usage at 55% is elevated but not critical, aligns with rule suggestion",Monitor only,ai
+2026-08-19T23:18:43.376095,beaconing,web-server-01,P1,Beaconing behavior to external IP despite clean reputation warrants high severity,SOC L2 / Security on-call,ai
+2026-08-19T23:18:44.266400,disk_space,db-server-01,P4,"Disk usage at 80% is elevated but not yet critical, aligns with rule suggestion.",Monitor only,ai
+2026-08-19T23:18:46.717405,failed_logins,web-server-02,P2,"49 failed logins from clean IP, likely misconfiguration or low-level brute-force; severity P2 appropriate",NOC Shift Lead,ai
+2026-08-19T23:18:47.549086,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:18:50.790454,beaconing,db-server-02,P2,"IP reputation score is 0 (clean) indicating the external IP is likely benign; regular-interval connections from a database server are often scheduled jobs or updates, so the threat is lower than a typical C2 beacon, warranting a downgrade to P2 while still escalating for review.",SOC L2 / Security on-call,ai
+2026-08-19T23:18:51.542490,disk_space,web-server-02,P4,"Disk usage at 45% is well within normal limits, no immediate action required.",Monitor only,ai
+2026-08-19T23:18:53.618648,beaconing,app-server-03,P3,"IP reputation is clean (score 0) and no additional indicators; beaconing may be benign scheduled traffic, so lower severity than P1",SOC L2 / Security on-call,ai
+2026-08-19T23:18:54.401743,disk_space,vpn-gateway-01,P4,"Disk usage at 73% is elevated but below critical thresholds, continue monitoring.",Monitor only,ai
+2026-08-19T23:18:56.968616,beaconing,app-server-03,P2,"Beaconing detected but external IP has a clean reputation (score 0), suggesting a likely benign scheduled connection rather than malicious C2 activity.",SOC L2 / Security on-call,ai
+2026-08-19T23:18:59.519903,beaconing,web-server-02,P1,Regular-interval connections to external IP indicate possible C2 despite low reputation score.,SOC L2 / Security on-call,ai
+2026-08-19T23:19:02.910449,beaconing,db-server-01,P2,"IP reputation is clean (score 0) indicating the external IP is likely benign, so the beaconing is less likely malicious; however the DB server contacting an external address is atypical, warranting a moderate priority and further investigation",SOC L2 / Security on-call,ai
+2026-08-19T23:19:05.176463,failed_logins,db-server-01,P2,"66 failed logins from a clean IP on a DB server; likely misconfiguration or brute-force attempt, but no malicious IP reputation – treat as P2.",NOC Shift Lead,ai
+2026-08-19T23:19:07.375332,failed_logins,vpn-gateway-01,P1,"Source IP has maximum abuse score and 43 failed login attempts, indicating a likely brute-force attack.",SOC L2 / Security on-call,ai
+2026-08-19T23:19:08.830456,host_down,vpn-gateway-01,P1,"VPN gateway down is a critical service affecting remote access for many users, requiring immediate investigation beyond routine checks.",NOC Manager,ai
+2026-08-19T23:19:11.994402,beaconing,vpn-gateway-01,P1,Beaconing to a high‑risk IP (reputation 100) indicates possible C2 activity.,SOC L2 / Security on-call,ai
+2026-08-19T23:19:13.237732,host_down,vpn-gateway-01,P1,VPN gateway down impacts remote access for all users; critical service outage requiring immediate attention,NOC Shift Lead,ai
+2026-08-19T23:19:15.484849,beaconing,db-server-02,P1,Beaconing to a known malicious IP with maximum reputation score indicates likely C2 activity; aligns with rule suggestion,SOC L2 / Security on-call,ai
+2026-08-19T23:19:16.566520,host_down,web-server-02,P2,"Host down confirmed, no maintenance known; P2 appropriate",NOC Shift Lead,ai
+2026-08-19T23:19:17.646664,host_down,vpn-gateway-01,P1,Critical VPN gateway is down with no known maintenance; impacts remote access for many users,NOC Shift Lead,ai
+2026-08-19T23:19:20.298735,failed_logins,vpn-gateway-01,P3,Failed login count within normal range.,Log only,ai
+2026-08-19T23:19:22.574809,failed_logins,app-server-03,P1,Source IP has maximum abuse score and multiple failed logins indicate brute-force attack.,SOC L2 / Security on-call,ai
+2026-08-19T23:19:24.684963,failed_logins,web-server-01,P3,Failed login count within normal range.,Log only,ai
+2026-08-19T23:19:26.483910,failed_logins,vpn-gateway-01,P1,IP has maximum abuse score and 52 failed VPN logins indicate a likely brute‑force attack,SOC L2 / Security on-call,ai
+2026-08-19T23:19:29.195347,disk_space,web-server-01,P4,Disk usage at 67% is elevated but not near critical thresholds.,Monitor only,ai
+2026-08-19T23:19:31.446160,host_down,web-server-01,P2,Host down for web-server-01 is non‑critical; P2 aligns with standard triage and no evidence of planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:19:36.990589,failed_logins,web-server-01,P2,"71 failed logins from a clean IP; volume suggests possible brute‑force or misconfiguration, warranting P2 attention",NOC Shift Lead,ai
+2026-08-19T23:19:40.253953,disk_space,vpn-gateway-01,P4,"Disk usage at 65% is elevated but not critical, continue monitoring.",Monitor only,ai
+2026-08-19T23:19:45.620842,failed_logins,app-server-03,P2,"Matches rule: 50 failed logins from a clean IP on a production app server; likely misconfiguration or brute‑force attempt, appropriate as P2.",NOC Shift Lead,ai
+2026-08-19T23:19:49.288114,failed_logins,db-server-02,P1,"Source IP has maximum abuse score and 51 failed login attempts, indicating a likely brute-force attack on db-server-02.",SOC L2 / Security on-call,ai
+2026-08-19T23:19:54.712324,beaconing,web-server-02,P1,"IP reputation is max (100) and beaconing indicates likely C2 activity, warranting highest priority.",SOC L2 / Security on-call,ai
+2026-08-19T23:19:57.715243,beaconing,vpn-gateway-01,P1,"Regular-interval connections to an external IP indicate possible C2 activity despite the clean IP reputation, warranting immediate escalation.",SOC L2 / Security on-call,ai
+2026-08-19T23:20:02.092861,disk_space,db-server-01,P4,48% disk usage is below critical thresholds; continue monitoring,Monitor only,ai
+2026-08-19T23:20:06.288083,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:20:09.393226,disk_space,vpn-gateway-01,P4,"41% disk usage is well below critical thresholds, no immediate action required.",Monitor only,ai
+2026-08-19T23:20:13.617048,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:20:19.058949,beaconing,web-server-01,P1,"Beaconing to a IP with maximum reputation score (100) strongly indicates a C2 channel, matching the rule's criteria for critical severity.",SOC L2 / Security on-call,ai
+2026-08-19T23:20:23.767044,failed_logins,db-server-02,P2,"High number of failed logins on a database server; IP reputation clean, likely misconfiguration or brute‑force attempt, warranting P2 handling.",NOC Shift Lead,ai
+2026-08-19T23:20:26.088074,disk_space,app-server-03,P1,"Disk usage at 98% on a production app server poses an immediate risk of service disruption, warranting critical (P1) attention.",System Owner,ai
+2026-08-19T23:20:30.712746,beaconing,web-server-02,P1,Beaconing to a known malicious IP with maximum reputation score; matches rule suggestion.,SOC L2 / Security on-call,ai
+2026-08-19T23:20:35.032262,host_down,db-server-01,P2,Host down for db-server-01 with no known maintenance; P2 is appropriate for a potentially critical DB server,NOC Shift Lead,ai
+2026-08-19T23:20:39.035574,beaconing,db-server-02,P2,"Beaconing observed but external IP has a clean reputation (score 0); could be legitimate scheduled traffic from the DB server, so moderate severity pending further investigation",SOC L2 / Security on-call,ai
+2026-08-19T23:20:44.615657,failed_logins,db-server-01,P1,"Source IP has a 100 reputation score and generated 16 failed login attempts on a critical DB server, indicating a likely brute‑force attack.",SOC L2 / Security on-call,ai
+2026-08-19T23:20:49.665603,beaconing,db-server-02,P1,"Beaconing activity detected from internal DB server to external IP; despite clean IP reputation, regular-interval connections indicate possible C2 and warrant immediate attention.",SOC L2 / Security on-call,ai
+2026-08-19T23:20:53.371182,beaconing,db-server-02,P2,"Beaconing detected but the external IP has a reputation score of 0, indicating it is benign; likely a scheduled task rather than malicious C2 activity.",SOC L2 / Security on-call,ai
+2026-08-19T23:20:58.181473,beaconing,web-server-02,P2,"IP reputation is clean (score 0) and no other malicious indicators; beaconing may be benign scheduled traffic, so downgrade to P2 for further investigation",SOC L2 / Security on-call,ai
+2026-08-19T23:21:04.221792,disk_space,db-server-02,P4,"Disk usage at 40% is within normal operating range, no immediate action required.",Monitor only,ai
+2026-08-19T23:21:06.578623,failed_logins,db-server-01,P2,65 failed logins from a clean IP on a database server could indicate a brute-force attempt or misconfiguration; severity remains P2.,NOC Shift Lead,ai
+2026-08-19T23:21:12.068679,failed_logins,vpn-gateway-01,P2,"77 failed logins on VPN gateway from clean IP; likely misconfiguration or brute‑force attempt, but IP reputation is clean.",NOC Shift Lead,ai
+2026-08-19T23:21:17.379193,host_down,vpn-gateway-01,P2,vpn-gateway-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:21:21.325467,disk_space,web-server-02,P4,Disk usage at 69% is below warning thresholds; no immediate action required.,Monitor only,ai
+2026-08-19T23:21:25.168826,disk_space,web-server-01,P4,Disk usage at 51% is not critical and within normal operating range.,Monitor only,ai
+2026-08-19T23:21:30.595906,beaconing,web-server-02,P1,Beaconing activity to a IP with maximum reputation score (100) strongly indicates a potential C2 channel; maintain highest severity,SOC L2 / Security on-call,ai
+2026-08-19T23:21:33.784810,failed_logins,db-server-02,P2,35 failed logins from a clean IP; likely misconfiguration or benign issue but warrants attention.,NOC Shift Lead,ai
+2026-08-19T23:21:37.611486,failed_logins,db-server-02,P2,"57 failed logins from a clean IP likely indicate misconfiguration or internal brute‑force attempt, appropriate for P2 handling.",NOC Shift Lead,ai
+2026-08-19T23:21:42.724448,disk_space,db-server-01,P4,"Disk usage at 52% is not critical, aligns with rule suggestion",Monitor only,ai
+2026-08-19T23:21:45.786629,beaconing,web-server-02,P1,Beaconing to a high‑reputation malicious IP (score 100) indicates likely C2 activity; matches rule suggestion,SOC L2 / Security on-call,ai
+2026-08-19T23:21:49.484389,beaconing,db-server-02,P2,"Beaconing detected but the external IP has a clean reputation score (0), suggesting the activity may be benign; downgrade to P2 for further investigation",SOC L2 / Security on-call,ai
+2026-08-19T23:21:54.045982,disk_space,db-server-02,P3,90% disk usage on a critical database server is high and could cause service disruption; requires prompt attention beyond passive monitoring.,Sysadmin team,ai
+2026-08-19T23:21:57.618587,failed_logins,db-server-01,P3,"Failed login count within normal range and IP reputation is clean, no immediate threat.",Log only,ai
+2026-08-19T23:22:01.855597,host_down,db-server-01,P2,db-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:22:05.472549,host_down,web-server-01,P2,Host down detected; matches rule suggestion and no indication of critical impact beyond standard service outage.,NOC Shift Lead,ai
+2026-08-19T23:22:09.454299,beaconing,web-server-02,P2,"Beaconing detected but external IP has a clean reputation score (0), reducing immediate threat level",SOC L2 / Security on-call,ai
+2026-08-19T23:22:14.361261,beaconing,vpn-gateway-01,P1,Beaconing to a high‑risk IP (reputation 100) indicates possible C2 activity.,SOC L2 / Security on-call,ai
+2026-08-19T23:22:17.523246,host_down,app-server-03,P2,app-server-03 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:22:21.571948,beaconing,db-server-02,P2,"Beaconing pattern detected on a critical DB server, but the external IP has a clean reputation (score 0) and no additional malicious indicators are present, suggesting a likely benign activity; downgrade to P2 for further investigation",SOC L2 / Security on-call,ai
+2026-08-19T23:22:26.682742,beaconing,web-server-02,P1,"Beaconing activity to an external IP, even with a clean reputation score, is a high‑risk indicator of possible C2 communication.",SOC L2 / Security on-call,ai
+2026-08-19T23:22:30.794857,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:22:35.588146,disk_space,app-server-03,P4,"66% disk usage is elevated but not near critical thresholds, so monitoring is sufficient.",Monitor only,ai
+2026-08-19T23:22:38.198430,beaconing,db-server-01,P1,Beaconing from critical DB server to IP with maximum reputation score (100) indicates likely C2 activity.,SOC L2 / Security on-call,ai
+2026-08-19T23:22:42.272995,beaconing,vpn-gateway-01,P1,Regular-interval connections to external IP - possible C2 beacon.,SOC L2 / Security on-call,ai
+2026-08-19T23:22:47.094978,disk_space,vpn-gateway-01,P4,45% disk usage is within normal range and not critical,Monitor only,ai
+2026-08-19T23:22:51.028349,failed_logins,web-server-01,P2,57 failed logins from a clean IP indicate a possible brute‑force attempt or misconfiguration; P2 is appropriate,NOC Shift Lead,ai
+2026-08-19T23:22:55.098674,failed_logins,web-server-02,P2,"33 failed logins from a clean IP, likely a misconfiguration rather than an attack",NOC Shift Lead,ai
+2026-08-19T23:22:59.163061,beaconing,web-server-01,P1,Regular-interval connections to external IP indicate possible C2 beacon despite low IP reputation score,SOC L2 / Security on-call,ai
+2026-08-19T23:23:04.371461,disk_space,db-server-02,P1,"Disk usage at 99% on critical DB server, imminent risk of service outage",System Owner,ai
+2026-08-19T23:23:08.148312,failed_logins,vpn-gateway-01,P2,"44 failed logins from a clean IP on VPN gateway indicate possible brute‑force or misconfiguration, warranting P2 attention.",NOC Shift Lead,ai
+2026-08-19T23:23:12.109867,disk_space,db-server-02,P4,Disk usage at 76% is elevated but not yet critical.,Monitor only,ai
+2026-08-19T23:23:16.075999,disk_space,app-server-03,P4,"Disk usage at 63% is elevated but not critical, no immediate action required.",Monitor only,ai
+2026-08-19T23:23:20.409130,host_down,web-server-01,P2,web-server-01 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:23:23.210474,host_down,web-server-02,P2,web-server-02 is unreachable and no maintenance has been reported; aligns with rule suggestion,NOC Shift Lead,ai
+2026-08-19T23:23:27.489554,failed_logins,db-server-01,P2,"66 failed logins on a critical DB server, IP clean but volume suggests possible brute-force; monitor and investigate.",NOC Shift Lead,ai
+2026-08-19T23:23:32.841002,failed_logins,db-server-02,P1,40 failed logins on a critical database server indicate possible brute‑force or credential compromise despite clean IP reputation; higher risk warrants P1 handling.,SOC Tier 1 Analyst,ai
+2026-08-19T23:23:38.648535,failed_logins,db-server-01,P3,Failed login count is within normal range and the source IP has a clean reputation score of 0.,Log only,ai
+2026-08-19T23:23:42.745361,host_down,db-server-02,P1,Database server down can impact production services; treat as critical,Incident Manager,ai
+2026-08-19T23:23:46.926925,host_down,web-server-02,P2,web-server-02 unreachable - verify no planned maintenance.,NOC Shift Lead,ai
+2026-08-19T23:23:51.426122,beaconing,db-server-02,P1,High reputation IP (score 100) with regular beaconing indicates likely C2 activity,SOC L2 / Security on-call,ai
+2026-08-19T23:23:54.613246,failed_logins,vpn-gateway-01,P1,"Source IP has maximum abuse score and 30 failed login attempts on VPN gateway, indicating a likely brute-force attack.",SOC L2 / Security on-call,ai
+2026-08-19T23:23:59.547368,beaconing,db-server-02,P1,Beaconing activity to a known malicious IP with maximum reputation score indicates high likelihood of C2 communication.,SOC L2 / Security on-call,ai
+2026-08-19T23:24:04.079147,host_down,db-server-02,P2,Host down for db-server-02 with no indication of planned maintenance; follow rule suggestion.,NOC Shift Lead,ai
+2026-08-19T23:24:08.531812,failed_logins,app-server-03,P2,"71 failed logins from a clean IP; likely misconfiguration or internal issue, severity P2 appropriate.",NOC Shift Lead,ai
+2026-08-19T23:24:12.909555,failed_logins,vpn-gateway-01,P2,High volume of failed VPN logins (76) from a clean IP suggests possible brute‑force or misconfiguration; severity P2 is appropriate.,NOC Shift Lead,ai
+2026-08-19T23:24:17.792880,failed_logins,app-server-03,P3,Failed login count within normal range and IP reputation is clean.,Log only,ai
+2026-08-19T23:24:20.876796,host_down,db-server-02,P1,"Critical database server down, likely service impact; requires immediate investigation",NOC Shift Lead,ai
+2026-08-19T23:24:25.852020,beaconing,db-server-01,P1,Regular-interval connections to external IP with maximum reputation score indicate high likelihood of C2 beaconing.,SOC L2 / Security on-call,ai
+2026-08-19T23:24:30.136269,failed_logins,web-server-02,P1,Source IP has maximum abuse score and 62 failed logins indicate brute-force attack,SOC L2 / Security on-call,ai
+2026-08-19T23:24:34.206795,disk_space,db-server-01,P4,"66% disk usage is below typical warning thresholds, not urgent",Monitor only,ai
+2026-08-19T23:24:37.624326,failed_logins,db-server-02,P3,Failed login count (18) is within expected range and IP reputation is clean.,Log only,ai
+2026-08-19T23:24:42.567513,failed_logins,web-server-02,P2,"80 failed logins from a clean IP likely indicate a misconfiguration rather than an active breach, so P2 is appropriate.",NOC Shift Lead,ai
+2026-08-19T23:24:45.981058,host_down,db-server-01,P1,Unexpected outage of critical database server with no known maintenance; immediate impact on services,Incident Manager,ai
+2026-08-19T23:24:50.275440,disk_space,app-server-03,P4,"55% disk usage is within acceptable range, no immediate action required.",Monitor only,ai

@@ -1,0 +1,811 @@
+[
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-01",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "db-server-01",
+      "percent_used": 80
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "web-server-02",
+      "count": 49,
+      "ip": "8.8.8.8"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-02"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "89.248.165.52"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "web-server-02",
+      "percent_used": 45
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "app-server-03",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "vpn-gateway-01",
+      "percent_used": 73
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "app-server-03",
+      "ip": "89.248.165.52"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-02",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-01",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-01",
+      "count": 66,
+      "ip": "13.107.42.14"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "vpn-gateway-01",
+      "count": 43,
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "vpn-gateway-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "vpn-gateway-01",
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "vpn-gateway-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-02"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "vpn-gateway-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "vpn-gateway-01",
+      "count": 26,
+      "ip": "1.1.1.1"
+    },
+    "expected_severity": "P3"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "app-server-03",
+      "count": 23,
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "web-server-01",
+      "count": 28,
+      "ip": "13.107.42.14"
+    },
+    "expected_severity": "P3"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "vpn-gateway-01",
+      "count": 52,
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "web-server-01",
+      "percent_used": 67
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "web-server-01",
+      "count": 71,
+      "ip": "142.250.66.14"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "vpn-gateway-01",
+      "percent_used": 65
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "app-server-03",
+      "count": 50,
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-02",
+      "count": 51,
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-02",
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "vpn-gateway-01",
+      "ip": "89.248.165.52"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "db-server-01",
+      "percent_used": 48
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "vpn-gateway-01",
+      "percent_used": 41
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-01",
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-02",
+      "count": 37,
+      "ip": "89.248.165.52"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "app-server-03",
+      "percent_used": 98
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-02",
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "db-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-01",
+      "count": 16,
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "89.248.165.52"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-02",
+      "ip": "89.248.165.52"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "db-server-02",
+      "percent_used": 40
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-01",
+      "count": 65,
+      "ip": "13.107.42.14"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "vpn-gateway-01",
+      "count": 77,
+      "ip": "1.1.1.1"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "vpn-gateway-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "web-server-02",
+      "percent_used": 69
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "web-server-01",
+      "percent_used": 51
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-02",
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-02",
+      "count": 35,
+      "ip": "142.250.66.14"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-02",
+      "count": 57,
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "db-server-01",
+      "percent_used": 52
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-02",
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "db-server-02",
+      "percent_used": 90
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-01",
+      "count": 14,
+      "ip": "13.107.42.14"
+    },
+    "expected_severity": "P3"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "db-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-02",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "vpn-gateway-01",
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "app-server-03"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "89.248.165.52"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-02",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "app-server-03",
+      "percent_used": 66
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-01",
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "vpn-gateway-01",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "vpn-gateway-01",
+      "percent_used": 45
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "web-server-01",
+      "count": 57,
+      "ip": "8.8.8.8"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "web-server-02",
+      "count": 33,
+      "ip": "8.8.8.8"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "web-server-01",
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "db-server-02",
+      "percent_used": 99
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "vpn-gateway-01",
+      "count": 44,
+      "ip": "1.1.1.1"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "db-server-02",
+      "percent_used": 76
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "app-server-03",
+      "percent_used": 63
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-02"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-01",
+      "count": 66,
+      "ip": "45.155.205.20"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-02",
+      "count": 40,
+      "ip": "13.107.42.14"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-01",
+      "count": 4,
+      "ip": "8.8.8.8"
+    },
+    "expected_severity": "P3"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "db-server-02"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "web-server-02"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "vpn-gateway-01",
+      "count": 30,
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-02",
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "db-server-02"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "app-server-03",
+      "count": 71,
+      "ip": "1.1.1.1"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "vpn-gateway-01",
+      "count": 76,
+      "ip": "13.107.42.14"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "app-server-03",
+      "count": 5,
+      "ip": "8.8.8.8"
+    },
+    "expected_severity": "P3"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "db-server-02"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "beaconing",
+      "host": "db-server-01",
+      "ip": "185.220.101.5"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "web-server-02",
+      "count": 62,
+      "ip": "185.220.101.4"
+    },
+    "expected_severity": "P1"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "db-server-01",
+      "percent_used": 66
+    },
+    "expected_severity": "P4"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "db-server-02",
+      "count": 18,
+      "ip": "8.8.8.8"
+    },
+    "expected_severity": "P3"
+  },
+  {
+    "alert": {
+      "type": "failed_logins",
+      "host": "web-server-02",
+      "count": 80,
+      "ip": "1.1.1.1"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "host_down",
+      "host": "db-server-01"
+    },
+    "expected_severity": "P2"
+  },
+  {
+    "alert": {
+      "type": "disk_space",
+      "host": "app-server-03",
+      "percent_used": 55
+    },
+    "expected_severity": "P4"
+  }
+]

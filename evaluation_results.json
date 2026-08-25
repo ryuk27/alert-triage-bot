@@ -1,0 +1,807 @@
+{
+  "total_alerts": 100,
+  "rule_accuracy_pct": 96.0,
+  "ai_accuracy_pct": 76.0,
+  "rows": [
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P3",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P3",
+      "rule_result": "P3",
+      "rule_correct": true,
+      "ai_result": "P3",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P3",
+      "rule_result": "P3",
+      "rule_correct": true,
+      "ai_result": "P3",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P2",
+      "rule_correct": false,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P2",
+      "rule_correct": false,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P2",
+      "rule_correct": false,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P3",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P3",
+      "rule_result": "P3",
+      "rule_correct": true,
+      "ai_result": "P3",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P2",
+      "rule_correct": false,
+      "ai_result": "P2",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P3",
+      "rule_result": "P3",
+      "rule_correct": true,
+      "ai_result": "P3",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P3",
+      "rule_result": "P3",
+      "rule_correct": true,
+      "ai_result": "P3",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "beaconing",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P1",
+      "rule_result": "P1",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P3",
+      "rule_result": "P3",
+      "rule_correct": true,
+      "ai_result": "P3",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "failed_logins",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P2",
+      "ai_correct": true
+    },
+    {
+      "alert_type": "host_down",
+      "expected": "P2",
+      "rule_result": "P2",
+      "rule_correct": true,
+      "ai_result": "P1",
+      "ai_correct": false
+    },
+    {
+      "alert_type": "disk_space",
+      "expected": "P4",
+      "rule_result": "P4",
+      "rule_correct": true,
+      "ai_result": "P4",
+      "ai_correct": true
+    }
+  ]
+}
